@@ -1,0 +1,40 @@
+# PROJECT BREAKDOWN - READ ME FIRST
+
+This folder works like a standard website but organized into "Pieces" (Components) to make it easier to manage.
+
+## 1. WHERE IS THE CODE?
+Go to the `src` folder. This is where all your work is.
+
+### 📂 src/data (The "Database")
+These files (`items.js`, `stock.js`...) contain the code that generates your **1000 Dummy Records**.
+- Open `items.js` to see how we create fake item names.
+- Open `stock.js` to see how we create random quantities.
+
+### 📂 src/components (The "UI Pieces")
+These are the visual blocks of your dashboard.
+- `Header.jsx`: The top bar with the title.
+- `DashboardCards.jsx`: The 4 cards showing "Total Items", "Low Stock", etc.
+- `InventoryTable.jsx`: The big table showing the list of items.
+- `TemperatureChart.jsx`: The Bar chart showing temperature.
+- `SlidePanel.jsx`: The side menu that opens when you click the Profile icon.
+
+### 📂 src/pages (The "Main Screen")
+- `Dashboard.jsx`: This is the **Brain** of the app. It imports all the data, calculates the totals (like how many are low stock), and puts all the components together on the screen.
+
+### 📂 src/styles (The "Colors and Layout")
+- `main.css`: Global styles (fonts, colors).
+- `dashboard.css`: Styles for cards and tables.
+
+## 2. HOW TO EXPLAIN THIS IN VIVA?
+"Sir/Ma'am,
+1. I created a **React Application** separated into Components for modularity.
+2. I did **NOT use a Backend API**; instead, I wrote a script in `src/data` to simulate a database with 1000 records.
+3. The `Dashboard.jsx` file loads this data and passes it to the `Table` and `Chart` components.
+4. The logic for 'Low Stock' is simple Javascript filtering (`items.filter(i => i.qty < 10)`)."
+
+## 3. HOW TO RUN?
+1. Open this folder in VS Code.
+2. Open Terminal.
+3. Type `npm install` (only needed once).
+4. Type `npm run dev`.
+5. Click the link (http://localhost:5173).
